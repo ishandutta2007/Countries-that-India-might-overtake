@@ -33,12 +33,14 @@ An economic comparison of **India's GDP per capita trajectory** against peer eme
 | **Venezuela** | 28.0 million | $124 billion | $4,358 | $4,350 | **-4.0%** | **0.5%** | Severe loss of productive knowhow and chronic underinvestment in oil infrastructure |
 | **Angola** | 41.0 million | $157 billion | $3,880 | $10,710 | **1.0%** | **3.6%** | Rapid population growth and gradual non-oil agricultural/mineral expansion |
 | **Iran** | 91.0 million | $312 billion | $3,548 | $20,159 | **1.1%** | **2.0%** | Post-2026 shock stabilization, though sanctions and low export complexity restrain upside |
+| **Bangladesh** | 175.4 million | $506 billion | $2,886 | $10,884 | **5.8%** | **5.0%** | RMG export resilience and remittance inflows, tempered by banking-sector and energy reforms |
 
 ### ✅ Countries that India have already overtaken
 
 | Country | Population | Nominal GDP (2026) | Nominal GDP Per Capita | GDP Per Capita (PPP) | Past 10-Yr Avg. (2016–2026) | Next 10-Yr Projected Avg. | Key Driver of the Next Decade |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Haiti** | 11.8 million | $39 billion | $2,100 | $3,010 | **-0.5%** | **1.7%** | Persistent governance fragility, infrastructure deficits, and weak capital accumulation |
+| **Pakistan** | 245.1 million | $450 billion | $1,840 | $7,370 | **3.2%** | **4.0%** | IMF-backed macro stabilization and young workforce, constrained by debt servicing and low export complexity |
 | **Sudan** | 50.0 million | $31 billion | $620 | $2,515 | **-1.0%** | **3.2%** | Base-effect rebound from civil war collapse, assuming gradual security stabilization |
 | **Yemen** | 41.0 million | $11 billion | $384 | $1,596 | **-2.0%** | **4.8%** | Steep base-effect bounce from a devastated economy if conflict and port blockades ease |
 
