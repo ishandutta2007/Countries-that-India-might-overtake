@@ -1,10 +1,24 @@
-# Countries That India Might Overtake in GDP Per Capita (2026–2036)
+<div align="center">
+
+![Countries That India Might Overtake Banner](assets/banner.svg)
+
+<p>
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/IMF%20WEO-Oct%202026-0ea5e9?style=flat-square" alt="IMF WEO Oct 2026" />
+  <img src="https://img.shields.io/badge/Focus-GDP%20Per%20Capita-10b981?style=flat-square" alt="GDP Per Capita" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+</div>
+
+# 🇮🇳 Countries That India Might Overtake in GDP Per Capita (2026–2036)
 
 An economic comparison of **India's GDP per capita trajectory** against peer emerging and middle-income economies with **nominal GDP per capita under $10,000** and **populations over 10 million**. Using data from the **IMF World Economic Outlook (October 2026)** and the **Harvard Growth Lab Atlas of Economic Complexity**, this analysis compares past 10-year real GDP growth (2016–2026) with projected 10-year growth (2026–2036).
 
-## Past vs. Projected 10-Year Real GDP Growth (<$10K Per Capita, >10M Population)
+## 📊 Past vs. Projected 10-Year Real GDP Growth (<$10K Per Capita, >10M Population)
 
-### Countries Above India (Nominal GDP Per Capita > ~$2,749)
+### 🚀 Countries Above India (Nominal GDP Per Capita > ~$2,749)
 
 | Country | Population | Nominal GDP (2026) | Nominal GDP Per Capita | Past 10-Yr Avg. (2016–2026) | Next 10-Yr Projected Avg. | Key Driver of the Next Decade |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -20,7 +34,7 @@ An economic comparison of **India's GDP per capita trajectory** against peer eme
 | **Angola** | 41.0 million | $157 billion | $3,880 | **1.0%** | **3.6%** | Rapid population growth and gradual non-oil agricultural/mineral expansion |
 | **Iran** | 91.0 million | $312 billion | $3,548 | **1.1%** | **2.0%** | Post-2026 shock stabilization, though sanctions and low export complexity restrain upside |
 
-#### Countries that India have already overtaken
+### ✅ Countries that India have already overtaken
 
 | Country | Population | Nominal GDP (2026) | Nominal GDP Per Capita | Past 10-Yr Avg. (2016–2026) | Next 10-Yr Projected Avg. | Key Driver of the Next Decade |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -28,11 +42,24 @@ An economic comparison of **India's GDP per capita trajectory** against peer eme
 | **Sudan** | 50.0 million | $31 billion | $620 | **-1.0%** | **3.2%** | Base-effect rebound from civil war collapse, assuming gradual security stabilization |
 | **Yemen** | 41.0 million | $11 billion | $384 | **-2.0%** | **4.8%** | Steep base-effect bounce from a devastated economy if conflict and port blockades ease |
 
-### Three Diverging Trajectories Over the Next 10 Years
+## 🧭 Three Diverging Trajectories Over the Next 10 Years
 
-* **Base-Effect Rebounders (Yemen, Sri Lanka, Iraq, Sudan):** Countries like Yemen (4.8%) and Sri Lanka (4.4%) show high projected averages largely because their economies contracted so deeply over the past decade. Even at 4%+ annual growth, Yemen and Sudan will take years just to recover their pre-war output levels.
-* **Complexity-Driven Turnarounds (Thailand, Tunisia):** Both rank relatively high on the Economic Complexity Index for their income tiers, giving them existing industrial capabilities to expand exports into global supply chains if domestic political and debt hurdles ease.
-* **Chronic Stagnation Traps (Venezuela, Ukraine, Haiti, South Africa, Iran, Ecuador):** These six economies are projected to stay at or below ~2.1% annual growth through the mid-2030s due to entrenched structural bottlenecks—ranging from war-induced demographic collapse in Ukraine to institutional and energy constraints in South Africa, Iran, and Venezuela.
+* 🔄 **Base-Effect Rebounders (Yemen, Sri Lanka, Iraq, Sudan):** Countries like Yemen (4.8%) and Sri Lanka (4.4%) show high projected averages largely because their economies contracted so deeply over the past decade. Even at 4%+ annual growth, Yemen and Sudan will take years just to recover their pre-war output levels.
+* ⚙️ **Complexity-Driven Turnarounds (Thailand, Tunisia):** Both rank relatively high on the Economic Complexity Index for their income tiers, giving them existing industrial capabilities to expand exports into global supply chains if domestic political and debt hurdles ease.
+* 🧱 **Chronic Stagnation Traps (Venezuela, Ukraine, Haiti, South Africa, Iran, Ecuador):** These six economies are projected to stay at or below ~2.1% annual growth through the mid-2030s due to entrenched structural bottlenecks—ranging from war-induced demographic collapse in Ukraine to institutional and energy constraints in South Africa, Iran, and Venezuela.
 
-*Sources: IMF World Economic Outlook (October 2026) and Harvard Growth Lab Atlas of Economic Complexity.*
+*📚 Sources: IMF World Economic Outlook (October 2026) and Harvard Growth Lab Atlas of Economic Complexity.*
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Countries-that-India-might-overtake&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Countries-that-India-might-overtake&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for checking out this repository! 🙏 If you found this economic analysis useful or interesting, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** it to explore or extend the data
+- 📢 **Sharing** it with others interested in macroeconomics and India's growth story
+
+You can also support my work by buying me a coffee via my [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007) ☕!
 
