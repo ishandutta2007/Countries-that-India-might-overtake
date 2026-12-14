@@ -22,7 +22,6 @@ An economic comparison of **India's GDP per capita trajectory** against peer eme
 
 | Country | Population | Nominal GDP (2026) | Nominal GDP Per Capita | GDP Per Capita (PPP) | Past 10-Yr Avg. (2016–2026) | Next 10-Yr Projected Avg. | Key Driver of the Next Decade |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Thailand** | 71.6 million | $599 billion | $8,370 | $27,724 | **1.8%** | **3.9%** | High manufacturing complexity and ASEAN supply-chain integration, tempered by aging |
 | **South Africa** | 64.0 million | $489 billion | $7,660 | $16,840 | **0.7%** | **1.8%** | Modest grid/rail stabilization, but low investment and structural unemployment cap growth |
 | **Ecuador** | 18.4 million | $138 billion | $7,580 | $17,830 | **1.9%** | **2.1%** | Weak export diversification and dollarization constraints keep growth near 2% |
 | **Azerbaijan** | 10.3 million | $78 billion | $7,458 | $26,786 | **2.0%** | **3.5%** | Non-oil transit corridor expansion and regional trade diversification |
